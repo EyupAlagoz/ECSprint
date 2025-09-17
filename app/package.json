@@ -1,0 +1,13 @@
+{
+  "name": "ecsprint-app",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node -e \"require('http').get('http://localhost:9999',()=>{}); console.log('Placeholder test executed');\""
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
